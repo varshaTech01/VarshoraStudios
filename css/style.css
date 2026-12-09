@@ -1,0 +1,95 @@
+body {
+    background-color: #F7F3EA;
+    color: #292929;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background-color: #17212B;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #E5B96F;
+}
+
+h1 {
+    color: #E5B96F;
+}
+
+h2 {
+    color: #17212B;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #C5A46D;
+    color: #17212B;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #E5B96F;
+}
+
+input, textarea {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #C5A46D;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #17212B;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+/* Center Alignment */
+
+section {
+    text-align: center;
+}
+
+section img {
+    display: block;
+    margin: auto;
+}
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+}
+
+#productContainer {
+    text-align: center;
+}
+
+table {
+    margin: auto;
+}
+
+form {
+    align-items: center;
+}
